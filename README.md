@@ -13,3 +13,6 @@ Works completely standalone — **zero `physblock` or Create dependency**, and c
 .\install-terralith.ps1 -InstanceDir "$env:APPDATA\horizon\instances\<your-instance>"
 ```
 Once installed, every new world created in that Horizon instance automatically enables `[file/terralith (world)]` (and you can toggle it in **Create New World → Data Packs**).
+
+### Using with Tectonic (Terratonic combo)
+After installing Terralith, run `horizon-tectonic`'s installer with `-WithTerralith` to activate Tectonic's `overlay.terratonic` compatibility layer on top of Terralith.
