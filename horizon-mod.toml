@@ -1,0 +1,15 @@
+id = "terralith_horizon"
+name = "Terralith (Horizon Bridge)"
+version = "2.6.2"
+description = "Standalone Horizon integration for Terralith by Stardust Labs — downloads the unmodified official Modrinth jar locally and upgrades it for Horizon 26.4.1 (zero physblock dependency)."
+authors = ["Stardust Labs (original Terralith)", "Create Rustified contributors (Horizon bridge)"]
+license = "MIT"
+homepage = "https://modrinth.com/datapack/terralith"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.4.1"
+horizon = "32847fd831fbc510add5a2596e3350a8df2d0790"
+mixins = "6c5f8ad3029f915e4b4579f3e34de2c316878e73"
